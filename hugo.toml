@@ -43,7 +43,7 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "404"]
   role = "containers"
   reach = "MP4, Matroska/WebM and MPEG-TS read and written; common audio formats read"
   gomod = true
-  result = "Copies, cuts and joins tracks with no re-encoding, subtitles and metadata included; cuts HLS/DASH segments, optionally encrypted. Refuses hostile files within bounds. Upscales frames with FSR 1.0, 3 times faster with <code>GOEXPERIMENT=simd</code> but still slower than ffmpeg, an open defect (<a href=\"https://go-avkit.github.io/docs/main/upscale/\">upscale</a>). <a href=\"https://go-avkit.github.io/docs/main/modules/#module-notes\">Details</a>."
+  result = "Copies, cuts and joins tracks with no re-encoding, subtitles and metadata included; cuts HLS/DASH segments, optionally encrypted. Refuses hostile files within bounds. Upscales frames with FSR 1.0, 4 times faster with <code>GOEXPERIMENT=simd</code> but still slower than ffmpeg, an open defect (<a href=\"https://go-avkit.github.io/docs/main/upscale/\">upscale</a>). <a href=\"https://go-avkit.github.io/docs/main/modules/#module-notes\">Details</a>."
 
 [[params.repos]]
   name = "bitstream"
