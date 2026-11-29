@@ -111,9 +111,9 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "404"]
 [[params.repos]]
   name = "av1"
   role = "bitstreams"
-  reach = "AV1 decoder in pure Go: headers, tile syntax and intra reconstruction (stages S0 to S2 of S0-S8)"
+  reach = "AV1 decoder in pure Go: intra frames with post-filters, no inter yet (stages S0 to S4 of S0-S8)"
   gomod = true
-  result = "Intra frames are rebuilt before the loop filters: all 283 intra frames of the 242 conformance vectors match a reference decoder. <a href=\"https://go-avkit.github.io/docs/main/av1/\">What it claims</a>."
+  result = "Intra frames are decoded through every post-filter: all 283 intra frames of the 242 conformance vectors match a reference decoder. <a href=\"https://go-avkit.github.io/docs/main/av1/\">What it claims</a>."
 
 [[params.repos]]
   name = "vectorbench"
