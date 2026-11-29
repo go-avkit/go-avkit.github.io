@@ -112,7 +112,7 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "404"]
   name = "vectorbench"
   role = "benchmark"
   reach = "Frame-by-frame VTracer vectorisation against x264, x265, SVT-AV1 and VP9"
-  gomod = true
+  gomod = false
   result = "On six Xiph clips the traced SVG is 270 to 4,150 times larger than a better-quality AV1 or HEVC encode. <a href=\"https://github.com/go-avkit/vectorbench\">go-avkit/vectorbench</a>."
 
 [params.brand]
