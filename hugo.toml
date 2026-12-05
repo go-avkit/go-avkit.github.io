@@ -106,7 +106,7 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "404"]
   role = "bitstreams"
   reach = "VP8 and VP9 decoder to planar YUV, behind decode"
   gomod = true
-  result = "VP8 decodes a 1080p picture in 3.4 ms on one core, 1.5 times libvpx, and libvpx's 373 decodable test vectors match. <a href=\"https://github.com/go-avkit/vpx\">go-avkit/vpx</a>."
+  result = "VP8 decodes a 1080p picture in 3.4 ms on one core, 1.5 times libvpx; VP9 (crowd_run 1080p, 1 tile, vpx v0.5.2) in 4.6 ms, 1.8 times libvpx; and libvpx's 373 decodable test vectors match. <a href=\"https://github.com/go-avkit/vpx\">go-avkit/vpx</a>."
 
 [[params.repos]]
   name = "av1"
