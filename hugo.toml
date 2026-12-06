@@ -111,9 +111,9 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "404"]
 [[params.repos]]
   name = "av1"
   role = "bitstreams"
-  reach = "AV1 decoder in pure Go: key, intra-only and inter frames, scalar (stages S0 to S6 of S0-S8)"
+  reach = "AV1 decoder in pure Go: profiles 0 to 2, up to 12 bits, scalar (stages S0 to S8, v0.6.0)"
   gomod = true
-  result = "All 240 libaom av1-1-b8 and b10 vectors match libaom's per-frame md5. <a href=\"https://go-avkit.github.io/docs/main/av1/\">What it claims</a>."
+  result = "All 240 libaom av1-1-b8 and b10 vectors match libaom's per-frame md5, and 2763 of 2763 Argon conformance streams pass (measured locally, not run in CI). <a href=\"https://go-avkit.github.io/docs/main/av1/\">What it claims</a>."
 
 [[params.repos]]
   name = "vectorbench"
