@@ -106,7 +106,7 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "404"]
   role = "bitstreams"
   reach = "VP8 and VP9 decoder to planar YUV, behind decode"
   gomod = true
-  result = "VP8 decodes a 1080p picture in 3.4 ms on one core, 1.5 times libvpx; VP9 (crowd_run 1080p, 1 tile, vpx v0.5.7) in 4.0 ms, 1.62 times libvpx (8.7 % faster than v0.5.2); and libvpx's 373 decodable test vectors match. Since v0.5.9 a decoded frame is bounded to 35651584 pixels by default (<code>Options.MaxPixels</code>; negative removes the bound): a 16-byte header can no longer request gigabytes, and a larger frame is refused with <code>ErrFrameTooLarge</code> (decode v0.20.6 reports <code>ErrOverLimit</code>). <a href=\"https://github.com/go-avkit/vpx\">go-avkit/vpx</a>."
+  result = "VP8 decodes a 1080p picture in 3.4 ms on one core, 1.5 times libvpx; VP9 (crowd_run 1080p, 1 tile, one core, vpx v0.5.20) takes 1.21 times the wall time of libvpx v1.17.0 (fastest of 45 runs) and 1.29 times its user-space CPU cycles; and libvpx's 373 decodable test vectors match. Since v0.5.9 a decoded frame is bounded to 35651584 pixels by default (<code>Options.MaxPixels</code>; negative removes the bound): a 16-byte header can no longer request gigabytes, and a larger frame is refused with <code>ErrFrameTooLarge</code> (decode v0.20.6 reports <code>ErrOverLimit</code>). <a href=\"https://github.com/go-avkit/vpx\">go-avkit/vpx</a>."
 
 [[params.repos]]
   name = "av1"
